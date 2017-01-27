@@ -1,9 +1,9 @@
-cli-worldgen sidebar
+# Cli-Worldgen Sidebar
 
-CliWorldGenerator.dll  
+**CliWorldGenerator.dll**   
 [Installing](https://github.com/KevinMech/cli-worldgen/wiki/Installing)
 
-WorldGenerator.exe
+**WorldGenerator.exe**
 
 
 
