@@ -3,8 +3,8 @@
 ___  
 **CliWorldGenerator.dll**   
 [Installing](https://github.com/KevinMech/cli-worldgen/wiki/Installing)  
-[Blank Generator](https://github.com/KevinMech/cli-worldgen/wiki/Blank-Generator)
-[Random Generator](https://github.com/KevinMech/cli-worldgen/wiki/Random-Generator)
+[Blank Generator](https://github.com/KevinMech/cli-worldgen/wiki/Blank-Generator)  
+[Random Generator](https://github.com/KevinMech/cli-worldgen/wiki/Random-Generator)  
 ___  
 
 **WorldGenerator.exe**
