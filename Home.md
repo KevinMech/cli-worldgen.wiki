@@ -2,7 +2,7 @@
 ***
 
 ## CliWorldGenerator.dll
-The file used to generate each map
+The library file used to generate each map
 
 ## WorldGenerator.exe
-The program used to demonstrate worldgen.dll
+The program used to demonstrate CliWorldGenerator.dll
