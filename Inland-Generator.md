@@ -6,7 +6,7 @@
 
 ## Statement
 ```C#
-Generator.GenerateInland(Height, Width);
+Generator.GenerateInland(Height, Width, treeDensity);
 ```
 In order to use this generator, call the statement above and supply the correct arguments
 
