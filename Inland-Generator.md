@@ -18,4 +18,4 @@ In order to use this generator, call the statement above and supply the correct 
 **Width:** *How many tiles wide the map will be*
 
 **treeDensity:** *The amount of trees that will be generated on the map*  
-*Limit: 0 - 100*
+*Limit: 0 - 100.   0 for none, 100 for full map*
